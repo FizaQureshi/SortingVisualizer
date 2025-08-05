@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sorting Visualizer</h1>
+    </header>
+
+    <section class="controls">
+      <div class="control-group">
+        <label for="algorithm">Algorithm</label>
+        <select id="algorithm">
+          <option value="bubble">Bubble Sort</option>
+          <option value="selection">Selection Sort</option>
+          <option value="insertion">Insertion Sort</option>
+          <option value="merge">Merge Sort</option>
+          <option value="quick">Quick Sort</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="arraySize">Array Size</label>
+        <input type="range" id="arraySize" min="10" max="100" value="50" />
+      </div>
+
+      <div class="control-group">
+        <label for="speed">Speed</label>
+        <input type="range" id="speed" min="50" max="1000" value="200" step="50" />
+      </div>
+
+        <!--<div class="control-group">
+            <label for="customArray">Custom Array</label>
+            <input type="text" id="customArray" placeholder="e.g. 50, 20, 80, 30" />
+        </div> -->
+
+
+      <button id="generateBtn">Generate Random Array</button>
+      <button id="sortBtn">Start Sorting</button>
+
+    </section>
+
+    <section class="bars" id="barsContainer"></section>
+
+    <footer>
+      <div class="legend"><div class="color default"></div>Default</div>
+      <div class="legend"><div class="color comparing"></div>Comparing</div>
+      <div class="legend"><div class="color swapping"></div>Swapping</div>
+      <div class="legend"><div class="color sorted"></div>Sorted</div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
